@@ -1,62 +1,54 @@
 # Release Notes
 
+The list below summarizes changes in each PySAM version and shows the matching SAM version. For details about changes in different SAM versions see https://NatLabRockies.github.io/SAM/doc/releasenotes.html.
+
+## Version 8.0.0, July 22, 2026 - SAM 2026.7.3, SSC Version 308
+
 ## Version 7.1.1, April 24, 2026 - SAM 2025.4.16 Revision 2, SSC Version 306
-* [SAM Release updates for Version 2025.4.16 Revision 2](https://natlabrockies.github.io/SAM/doc/releasenotes.html)
 
 ## Version 7.1.0, July 24, 2025 - SAM 2025.4.16 Revision 1, SSC Version 303
-* [SAM Release updates for Version 2025.4.16 Revision 1](https://nrel.github.io/SAM/doc/releasenotes.html)
 
 ## Version 7.0.0, Apr, 17 2025 - SAM 2025.4.16, SSC Version 302
-* [SAM Release updates for Version 2025.4.16](https://nrel.github.io/SAM/doc/releasenotes.html)
 * Added GETEM model and equations for Geothermal (#189)
 * Fixed AdjustmentFactors to be specific to the module (#188)
 * Dropped Python 3.8 support
 
 ## Version 6.0.0, Dec 12, 2024 - SAM 2024.12.12, SSC Version 298
-* [SAM Release updates for Version 2024.12.12](https://nrel.github.io/SAM/doc/releasenotes.html)
 * GenericSystem renamed to CustomGeneration
 * Fix attribute error when using "value" on non-existing attribute (#178)
 * Added Python 3.13 support
 
 ## Version 5.1.0, Mar 13, 2024 - SAM 2023.12.17, Revision 1, SSC Version 290
-* [SAM Release updates for Version 2023.12.17 Revision 1](https://nrel.github.io/SAM/doc/releasenotes.html)
 * Enable Hybrids in PySAM (#162)
 
 ## Version 5.0.0, Dec 13, 2023 - SAM 2023.12.17, SSC Version 288
-* [SAM Release updates for Version 2023.12.17](https://nrel.github.io/SAM/doc/releasenotes.html)
 * Fix AdjustmentFactors (#158)
 * Fix Non-annual Pvwatts simulations (#159)
 
 ## Version 4.2.0, June 30, 2023 - SAM 2022.11.21, Revision 3, SSC Version 280
-* [SAM Release updates for Version 2022.11.21 Revision 3](https://nrel.github.io/SAM/doc/releasenotes.html)
 * Fix support for arm64 and aarch64 (#143, #144)
 * Fix URDB v8 function (#145)
 * Windpower module example (#148)
 * Battery functions for reopt sizing (#149)
 
 ## Version 4.1.0, Feb 24, 2023 - SAM 2022.11.21, Revision 1, SSC Version 279
-* [SAM Release updates for Version 2022.11.21 Revision 2](https://nrel.github.io/SAM/doc/releasenotes.html)
 * Updated Documentation for INOUT variables (#141)
 * Added tolerance for Battery sizing tool (#140)
 * Add Python 3.11 support
 
 ## Version 4.0.0, Dec 10, 2022 - SAM 2022.11.21, SSC Version 278
-* [SAM Release updates for Version 2022.11.21](https://nrel.github.io/SAM/doc/releasenotes.html)
 * Added LoadTools, URDBv8 support and utility rate fixes (#126, 128)
 * License update (#127)
 * PySSC modifications for arrays (#125)
 
 ## Version 3.0.2, Sep 27, 2022 - SAM 2021.12.02, Revision 2, SSC Version 274
-* [SAM Release updates for Version 2021.12.02 Revision 2](https://nrel.github.io/SAM/doc/releasenotes.html)
 * Added support for Apple Silicon (#108)
 
 ## Version 3.0.1, Mar 4, 2022 - SAM 2021.12.02, Revision 1, SSC Version 268
-* [SAM Release updates for Version 2021.12.02 Revision 1](https://nrel.github.io/SAM/doc/releasenotes.html)
 * Moved all stub files from NREL-PySAM-stubs package into NREL-PySAM (#109)
 
 ## Version 3.0.0, Dec 23, 2021 ~ SAM 2021.12.02, SSC Version 267
 * __Warning: Significant changes to Battery and UtilityRate5 Modules, including redefinition of some variables.__
- Please see [SSC Release Notes](https://nrel.github.io/ssc/doc/releasenotes.html) for description of functionality and
  variable changes, and please see "Version Changes" section in [PySAM Documentation](https://nrel-pysam.readthedocs.io/)
  for full list of variable changes.
 * Fix FetchResourceFiles's InsecureRequestWarning (#89); html error messages (#94); verbosity (#96)
@@ -64,7 +56,6 @@
 * Fix URDBv7_to_ElectricityRates error for certain demand structures (#99)
 * Add Python 3.10 Support (#104)
 * New Example for Selecting Modules and Inverter from the SAM Library (#103)
-* [SAM Release updates for Version 2021.12.02](https://nrel.github.io/SAM/doc/releasenotes.html)
 
 ## Version 2.2.4, Aug 20, 2021 ~ SAM 2020.11.29, Revision 2, SSC Version 259
 * Fix bug in Battery LMO/LTO life model
@@ -78,7 +69,6 @@
 * Updates and Examples for WaveFileReader (#87)
 * Fix bug in 5-min PV files (#88)
 * Add `replace` function for Module and Module's Groups (#93)
-* [SAM Release updates for Version 2020.11.29 Revision 2](https://nrel.github.io/SAM/doc/releasenotes.html)
 
 ## Version 2.2.2, Mar 19, 2021 ~ SAM 2020.11.29 Revision 1, SSC Version 253
 * Add `unassign` function to modules (#65)
@@ -92,10 +82,8 @@
 * Fix docs for TcsMoltenSalt (#66)
 * Update Import from SAM GUI example to use "PySAM JSON" option in Generate Code
 * Better error messaging (#74)
-* [SAM Release updates for Version 2020.11.29 Revision 1](https://nrel.github.io/SAM/doc/releasenotes.html)
 
 ## Version 2.2.0, Dec 2, 2020 ~ SAM 2020.11.29, SSC Version 250
-* [SAM Release updates for Version 2020.11.29](https://nrel.github.io/SAM/doc/releasenotes.html)
 * Rename StandAloneBattery to Battery
 * New module: BatteryStateful with 3 defaults: NMCGraphite, LFPGraphite, LeadAcid
 * BatteryTools functions for switching chemistries
@@ -125,7 +113,6 @@
 * Self-shading calculation speed-up for Pvwattsv7, Pvsamv1 & Pvwattsv5
 
 ## Version 2.1.3, May 29, 2020 ~ SAM 2020.2.29 r2, SSC Version 240
-* [SAM Release fixes for revision 2](https://nrel.github.io/SAM/doc/releasenotes.html)
 
 ## Version 2.1.1, May 15, 2020 ~ SAM 2020.2.29 r1, SSC Version 238
 * reopt size post bug

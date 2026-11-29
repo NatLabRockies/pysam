@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "NREL-PySAM"
-description = "Obsolete paackage. Use the new NLR-PySAM package instead. Python interface to the System Advisor Model (SAM) from NLR."
+description = "Obsolete package. Use the new NLR-PySAM package instead. Python interface to the System Advisor Model (SAM) from NLR."
 readme = {file = "RELEASE.md", content-type = "text/markdown"}
 license = "BSD-3-Clause"
 authors = [
