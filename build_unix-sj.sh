@@ -63,7 +63,7 @@ eval "$(mamba shell hook --shell bash)"
 # Stage external files (libs, defaults) into PySAM/
 python prepare_build.py || exit
 
-for PYTHONENV in cp39-cp39 cp310-cp310 cp311-cp311 cp312-cp312 cp313-cp313 cp314-cp314
+for PYTHONENV in cp39-cp39 cp310-cp310 cp311-cp311 cp312-cp312 cp313-cp313 cp314-cp314 cp315-cp315
 do
   conda deactivate
    conda activate $PYTHONENV
@@ -80,12 +80,12 @@ do
    yes | pip install "$REPAIRED_WHEEL"
 
 
-#   pytest -s tests 
-#   retVal=$?
-#   if [ $retVal -ne 0 ]; then
-#       echo "Error in Tests"
-#       exit 1
-#   fi
+   pytest -s tests 
+   retVal=$?
+   if [ $retVal -ne 0 ]; then
+       echo "Error in Tests"
+       exit 1
+   fi
 done
 
 
@@ -104,7 +104,7 @@ python prepare_build.py --clean
 
 #
 # Building for Manylinux1
-#
+# change to 2_32 after Eagle is retired
 
 cd ..
 if [ "$(python3 -c "import platform; print(platform.processor())")" = "arm" ]
@@ -115,7 +115,7 @@ then
 else
     docker pull quay.io/pypa/manylinux_2_34_x86_64
     # docker run --rm -dit -v $(pwd):/io quay.io/pypa/manylinux_2_28_x86_64 /bin/bash
-    docker run --rm -v $(pwd):/io quay.io/pypa/manylinux_2_34_x86_64 /io/pysam/build_manylinux.sh || exit
+    docker run --rm -v $(pwd):/io quay.io/pypa/manylinux_2_28_x86_64 /io/pysam/build_manylinux.sh || exit
 fi
 
 rename -s linux manylinux2014 $PYSAMDIR/dist/wheelhouse/*-manylinux_*
