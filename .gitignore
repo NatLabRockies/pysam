@@ -45,3 +45,5 @@ tests/tmp/nsrdb_data_query_response_39.7383155_-105.1800775.json
 tests/tmp/nsrdb_39.7383155_-105.1800775_nsrdb-GOES-aggregated-v4-0-0_60_2024.csv
 
 *.gz
+
+tests/tmp/nsrdb_39.7383155_-105.1800775_nsrdb-GOES-aggregated-v4-0-0_30_2018.csv

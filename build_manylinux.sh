@@ -78,6 +78,7 @@ do
    "$PYBIN/pip" install --force-reinstall "$REPAIRED_WHEEL" || exit 1
    cp "$REPAIRED_WHEEL" "$WHEEL"
 
+# comment next line to skip tests
 #   "$PYBIN/pytest" -s tests || { echo "Error in Tests"; exit 1; }
 done
 
