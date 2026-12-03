@@ -78,7 +78,7 @@ do
    python -m repairwheel "$WHEEL" -l "$ORTOOLSDIR/lib" -o dist/wheelhouse/
    REPAIRED_WHEEL=$(ls dist/wheelhouse/nrel_pysam-*-$PYTHONENV-*macos*$ARCH.whl)
    yes | pip install "$REPAIRED_WHEEL"
-   cp REPAIRED_WHEEL WHEEL
+   cp "$REPAIRED_WHEEL" "$WHEEL"
 
 #   pytest -s tests 
 #   retVal=$?
