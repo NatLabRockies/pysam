@@ -21,7 +21,7 @@ master_doc = 'index'
 
 # -- Project information -----------------------------------------------------
 
-project = 'NLR-PySAM'
+project = 'NREL-PySAM'
 copyright = '2026, National Laboratory of the Rockies'
 author = 'dguittet'
 
