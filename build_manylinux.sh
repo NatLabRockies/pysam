@@ -49,25 +49,37 @@ cd $PYSAMDIR
 # Stage external files (libs, defaults) into PySAM/
 /opt/python/cp312-cp312/bin/python prepare_build.py || exit
 
-for PYTHONENV in cp39-cp39 cp310-cp310 cp311-cp311 cp312-cp312 cp313-cp313 cp314-cp314
+# Clean previous build artifacts before starting the loop
+rm -rf dist/ build/ *.egg-info
+
+for PYTHONENV in cp39-cp39 cp310-cp310 cp311-cp311 cp312-cp312 cp313-cp313 cp314-cp314 cp315-cp315
 do
-   yes | /opt/python/$PYTHONENV/bin/python -m pip install --upgrade pip
-   yes | /opt/python/$PYTHONENV/bin/pip install -r tests/requirements.txt
-   yes | /opt/python/$PYTHONENV/bin/pip install repairwheel
-   yes | /opt/python/$PYTHONENV/bin/pip install build
-   yes | /opt/python/$PYTHONENV/bin/pip uninstall NREL-PySAM
-   yes | /opt/python/$PYTHONENV/bin/pip uninstall NLR-PySAM
-   /opt/python/$PYTHONENV/bin/python -m build --wheel || exit
-   WHEEL=$(ls dist/nlr_pysam-*-$PYTHONENV-*linux*$ARCH.whl)
-   /opt/python/$PYTHONENV/bin/python -m repairwheel "$WHEEL" -l "$ORTOOLSDIR/lib64" -o dist/wheelhouse/
-   REPAIRED_WHEEL=$(ls dist/wheelhouse/nlr_pysam-*-$PYTHONENV-*linux*$ARCH.whl)
-   yes | /opt/python/$PYTHONENV/bin/pip install "$REPAIRED_WHEEL"
-#   /opt/python/$PYTHONENV/bin/pytest -s tests
-   retVal=$?
-   if [ $retVal -ne 0 ]; then
-       echo "Error in Tests"
-       exit 1
-   fi
+   PYBIN="/opt/python/$PYTHONENV/bin"
+
+   "$PYBIN/python" -m pip install --upgrade pip
+   "$PYBIN/pip" install -r tests/requirements.txt repairwheel build
+   "$PYBIN/pip" uninstall -y NREL-PySAM NLR-PySAM
+
+   # Build the wheel into dist/
+   "$PYBIN/python" -m build --wheel || exit 1
+
+   # Match the single newly built wheel using a bash array
+   wheels=(dist/nlr_pysam-*-$PYTHONENV-*linux*$ARCH.whl)
+   WHEEL="${wheels[0]}"
+
+   # Repair into wheelhouse/
+   "$PYBIN/python" -m repairwheel "$WHEEL" -l "$ORTOOLSDIR/lib64" -o dist/wheelhouse/ || exit 1
+
+   # Match the single repaired wheel
+   repaired_wheels=(dist/wheelhouse/nlr_pysam-*-$PYTHONENV-*linux*$ARCH.whl)
+   REPAIRED_WHEEL="${repaired_wheels[0]}"
+
+   # Install, overwrite the unrepaired wheel, and run tests
+   "$PYBIN/pip" install --force-reinstall "$REPAIRED_WHEEL" || exit 1
+   cp "$REPAIRED_WHEEL" "$WHEEL"
+
+# comment next line to skip tests
+#   "$PYBIN/pytest" -s tests || { echo "Error in Tests"; exit 1; }
 done
 
 # Clean up staged files

@@ -15,18 +15,18 @@ REM e.g. build_win.bat -python="myenv" to create using the conda environment "my
 
 
 REM do not persist variables for subsequent runs
-set version="NA"
-SET "python_version=pysam_build_3.9 pysam_build_3.10 pysam_build_3.11 pysam_build_3.12 pysam_build_3.13 pysam_build_3.14"
-SET tests="run"
+set "version="
+SET "python_version=pysam_build_3.9 pysam_build_3.10 pysam_build_3.11 pysam_build_3.12 pysam_build_3.13 pysam_build_3.14 pysam_build_3.15"
+SET "tests=run"
 
 :loop
 IF NOT "%1"=="" (
     IF "%1"=="-python" (
-        SET version=%2
+        SET "version=%~2"
         SHIFT
     )
     IF "%1"=="-tests" (
-        SET tests=%2
+        SET "tests=%~2"
         SHIFT
     )
     SHIFT
@@ -44,13 +44,15 @@ if "%version%"=="3.9" (
     SET "python_version=pysam_build_3.13"
 ) else if "%version%"=="3.14" (
     SET "python_version=pysam_build_3.14"
-) else if "%version%" NEQ ""NA"" (
+) else if NOT "%version%"=="" (
     SET "python_version=%version%"
 )
 
 ECHO python = %python_version%
 ECHO tests = %tests%
 
+ECHO python = %python_version%
+ECHO tests = %tests%
 
 echo y | rmdir %SSCDIR%\..\build_pysam /s
 mkdir %SSCDIR%\..\build_pysam
@@ -66,6 +68,7 @@ if errorlevel 1 (
 
 cd %PYSAMDIR%
 echo y | rmdir build /s
+REM echo y | del dist\*
 
 REM Stage external files (libs, defaults) into PySAM\
 python prepare_build.py

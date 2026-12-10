@@ -10,7 +10,7 @@ https://nlr-pysam.readthedocs.io
 
 
 ## Requirements
-1. Python 3.9 - 3.14, 64 bit
+1. Python 3.9 - 3.15, 64 bit
 2. Operating system:
 	- MacOSX 12.0+
 	- Most Linux
