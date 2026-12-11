@@ -545,7 +545,7 @@ Geothermal -- LCOE Calculator (FCR Method)
 
       Configuration name for defaults: *"GeothermalPowerLCOECalculator"*
 
-      :doc:`../modules/Geothermal`, :doc:`../modules/Grid`, :doc:`../modules/LcoefcrElectricity`
+      :doc:`../modules/Geothermal`, :doc:`../modules/Grid`, :doc:`../modules/Lcoefcr`
 
 Geothermal -- Merchant Plant
 ---------------------------------------------------------------------------------
@@ -563,7 +563,7 @@ Geothermal -- No Financial Model
 
       Configuration name for defaults: *"GeothermalPowerNone"*
 
-      :doc:`../modules/GeothermalNoFin`, :doc:`../modules/Grid`
+      :doc:`../modules/Geothermal`, :doc:`../modules/Grid`
 
 Geothermal -- Partnership Flip with Debt
 ---------------------------------------------------------------------------------

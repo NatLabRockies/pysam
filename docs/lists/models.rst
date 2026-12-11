@@ -64,9 +64,6 @@
 :doc:`../modules/GeothermalCosts` (HD)
       Geothermal cost equations.
 
-:doc:`../modules/GeothermalNoFin` (HD)
-      Geothermal monthly and hourly models using general power block code from TRNSYS Type 224 code by M.Wagner, and some GETEM model code.
-
 :doc:`../modules/Grid` (HD)
       Grid model
 
@@ -104,9 +101,6 @@
       Calculate levelized cost of energy using fixed charge rate method.
 
 :doc:`../modules/LcoefcrDesign` (HD)
-      Calculate levelized cost of energy using fixed charge rate method.
-
-:doc:`../modules/LcoefcrElectricity` (HD)
       Calculate levelized cost of energy using fixed charge rate method.
 
 :doc:`../modules/Levpartflip`
@@ -300,7 +294,6 @@
     ../modules/Fuelcell.rst
     ../modules/Geothermal.rst
     ../modules/GeothermalCosts.rst
-    ../modules/GeothermalNoFin.rst
     ../modules/Grid.rst
     ../modules/Hcpv.rst
     ../modules/HostDeveloper.rst
@@ -314,7 +307,6 @@
     ../modules/Layoutarea.rst
     ../modules/Lcoefcr.rst
     ../modules/LcoefcrDesign.rst
-    ../modules/LcoefcrElectricity.rst
     ../modules/Levpartflip.rst
     ../modules/LinearFresnelDsgIph.rst
     ../modules/Merchantplant.rst
