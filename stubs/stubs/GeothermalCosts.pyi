@@ -56,19 +56,37 @@ class GeothermalCosts(object):
 		geotherm_cost_conf_multiplier = float
 		geotherm_cost_conf_non_drill = float
 		geotherm_cost_conf_num_wells = float
+		geotherm_cost_contingency_percent = float
+		geotherm_cost_drilling_amount_specified = float
+		geotherm_cost_drilling_calc = float
+		geotherm_cost_epc_fixed = float
+		geotherm_cost_epc_percent = float
 		geotherm_cost_expl_lump_sum = float
 		geotherm_cost_expl_multiplier = float
 		geotherm_cost_expl_non_drill = float
 		geotherm_cost_expl_num_wells = float
+		geotherm_cost_indirect_amount_specified = float
+		geotherm_cost_indirect_calc = float
 		geotherm_cost_inj_cost_curve = float
 		geotherm_cost_inj_cost_curve_welldiam = float
 		geotherm_cost_inj_cost_curve_welltype = float
+		geotherm_cost_plant_auto_estimate = float
+		geotherm_cost_plant_per_kW_input = float
+		geotherm_cost_plant_total_calc = float
+		geotherm_cost_plm_fixed = float
+		geotherm_cost_plm_percent = float
 		geotherm_cost_prod_cost_curve = float
 		geotherm_cost_prod_cost_curve_welldiam = float
 		geotherm_cost_prod_cost_curve_welltype = float
+		geotherm_cost_prod_inj_non_drill = float
 		geotherm_cost_pump_casing_cost = float
 		geotherm_cost_pump_fixed = float
 		geotherm_cost_pump_per_foot = float
+		geotherm_cost_pumping_amount_specified = float
+		geotherm_cost_pumping_calc = float
+		geotherm_cost_recap_specified = float
+		geotherm_cost_recap_use_calc = float
+		geotherm_cost_sales_tax_percent = float
 		geotherm_cost_stim_non_drill = float
 		gross_cost_output = float
 		gross_output = float
@@ -76,10 +94,12 @@ class GeothermalCosts(object):
 		inj_pump_hp = float
 		lp_flash_pressure = float
 		ncg_condensate_pump = float
+		net_plant_output = float
 		num_wells_getem = float
 		num_wells_getem_inj_drilled = float
 		num_wells_getem_prod_drilled = float
 		num_wells_getem_prod_failed = float
+		num_wells_getem_prod_inj_sum = float
 		ppi_base_year = float
 		pressure_ratio_1 = float
 		pressure_ratio_2 = float
@@ -92,6 +112,7 @@ class GeothermalCosts(object):
 		qRejectByStage_3 = float
 		qRejectTotal = float
 		resource_depth = float
+		sales_tax_rate = float
 		spec_vol = float
 		spec_vol_lp = float
 		stimulation_type = float
@@ -100,6 +121,40 @@ class GeothermalCosts(object):
 		v_stage_3 = float
 		x_hp = float
 		x_lp = float
+
+
+	class FinancialModel(object):
+		def assign(self, dict): 
+			pass
+	
+		def replace(self, dict): 
+			pass
+	
+		def export(self) -> dict:
+			pass
+	
+		def __init__(self, *args, **kwargs): 
+			pass
+
+
+		geo_financial_model = float
+
+
+	class Common(object):
+		def assign(self, dict): 
+			pass
+	
+		def replace(self, dict): 
+			pass
+	
+		def export(self) -> dict:
+			pass
+	
+		def __init__(self, *args, **kwargs): 
+			pass
+
+
+		geotherm_cost_plant_total_amount_specified = float
 
 
 	class Outputs(object):
@@ -122,33 +177,49 @@ class GeothermalCosts(object):
 		baseline_cost = float
 		conf_drilling_cost = float
 		conf_total_cost = float
+		contingency_cost = float
 		engineering_cost = float
+		epc_total_cost = float
 		expl_drilling_cost = float
+		expl_per_well_cost = float
 		expl_total_cost = float
 		field_gathering_num_wells = float
-		indirect_pump_cost = float
+		indirect_cost = float
 		indirect_pump_gathering_cost = float
 		inj_num_pumps = float
 		inj_pump_cost = float
 		inj_pump_cost_per_pump = float
 		inj_total_cost = float
 		inj_well_cost = float
+		installed_cost_per_kW = float
 		piping_cost_per_well = float
+		plm_total_cost = float
+		prod_inj_total_cost = float
 		prod_pump_cost = float
 		prod_pump_cost_per_well = float
 		prod_total_cost = float
 		prod_well_cost = float
 		pump_cost_install = float
 		pump_only_cost = float
+		sales_tax_cost = float
 		stim_cost_non_drill = float
 		stim_cost_per_well = float
 		stim_total_cost = float
+		sum_prod_inj_total_cost = float
+		system_recapitalization_cost = float
+		total_capital_cost = float
+		total_direct_cost = float
 		total_drilling_cost = float
+		total_drilling_cost_used = float
 		total_drilling_permitting = float
 		total_expl_permitting = float
 		total_gathering_cost = float
+		total_installed_cost = float
+		total_plant_cost = float
+		total_plant_cost_used = float
 		total_pump_cost = float
 		total_pump_gathering_cost = float
+		total_pump_gathering_cost_used = float
 		total_surface_equipment_cost = float
 
 

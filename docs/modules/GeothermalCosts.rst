@@ -6,7 +6,7 @@ GeothermalCosts
 .. automodule:: PySAM.GeothermalCosts
 	:members:
 
-GeothermalCosts is a wrapper for the SSC compute module `cmod_geothermal_costs.cpp <https://github.com/NREL/ssc/blob/develop/ssc/cmod_geothermal_costs.cpp>`_
+GeothermalCosts is a wrapper for the SSC compute module `cmod_geothermal_costs.cpp <https://github.com/NatLabRockies/ssc/blob/develop/ssc/cmod_geothermal_costs.cpp>`_
 
 Interdependent Variables
 --------------------------
@@ -25,6 +25,18 @@ GeoHourly Group
 ----------------
 
 .. autoclass:: PySAM.GeothermalCosts.GeothermalCosts.GeoHourly
+	:members:
+
+FinancialModel Group
+---------------------
+
+.. autoclass:: PySAM.GeothermalCosts.GeothermalCosts.FinancialModel
+	:members:
+
+Common Group
+-------------
+
+.. autoclass:: PySAM.GeothermalCosts.GeothermalCosts.Common
 	:members:
 
 Outputs Group

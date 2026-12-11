@@ -248,6 +248,66 @@ GeoHourly_set_geotherm_cost_conf_num_wells(VarGroupObject *self, PyObject *value
 }
 
 static PyObject *
+GeoHourly_get_geotherm_cost_contingency_percent(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_GeoHourly_geotherm_cost_contingency_percent_nget, self->data_ptr);
+}
+
+static int
+GeoHourly_set_geotherm_cost_contingency_percent(VarGroupObject *self, PyObject *value, void *closure)
+{
+	return PySAM_double_setter(value, SAM_GeothermalCosts_GeoHourly_geotherm_cost_contingency_percent_nset, self->data_ptr);
+}
+
+static PyObject *
+GeoHourly_get_geotherm_cost_drilling_amount_specified(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_GeoHourly_geotherm_cost_drilling_amount_specified_nget, self->data_ptr);
+}
+
+static int
+GeoHourly_set_geotherm_cost_drilling_amount_specified(VarGroupObject *self, PyObject *value, void *closure)
+{
+	return PySAM_double_setter(value, SAM_GeothermalCosts_GeoHourly_geotherm_cost_drilling_amount_specified_nset, self->data_ptr);
+}
+
+static PyObject *
+GeoHourly_get_geotherm_cost_drilling_calc(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_GeoHourly_geotherm_cost_drilling_calc_nget, self->data_ptr);
+}
+
+static int
+GeoHourly_set_geotherm_cost_drilling_calc(VarGroupObject *self, PyObject *value, void *closure)
+{
+	return PySAM_double_setter(value, SAM_GeothermalCosts_GeoHourly_geotherm_cost_drilling_calc_nset, self->data_ptr);
+}
+
+static PyObject *
+GeoHourly_get_geotherm_cost_epc_fixed(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_GeoHourly_geotherm_cost_epc_fixed_nget, self->data_ptr);
+}
+
+static int
+GeoHourly_set_geotherm_cost_epc_fixed(VarGroupObject *self, PyObject *value, void *closure)
+{
+	return PySAM_double_setter(value, SAM_GeothermalCosts_GeoHourly_geotherm_cost_epc_fixed_nset, self->data_ptr);
+}
+
+static PyObject *
+GeoHourly_get_geotherm_cost_epc_percent(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_GeoHourly_geotherm_cost_epc_percent_nget, self->data_ptr);
+}
+
+static int
+GeoHourly_set_geotherm_cost_epc_percent(VarGroupObject *self, PyObject *value, void *closure)
+{
+	return PySAM_double_setter(value, SAM_GeothermalCosts_GeoHourly_geotherm_cost_epc_percent_nset, self->data_ptr);
+}
+
+static PyObject *
 GeoHourly_get_geotherm_cost_expl_lump_sum(VarGroupObject *self, void *closure)
 {
 	return PySAM_double_getter(SAM_GeothermalCosts_GeoHourly_geotherm_cost_expl_lump_sum_nget, self->data_ptr);
@@ -296,6 +356,30 @@ GeoHourly_set_geotherm_cost_expl_num_wells(VarGroupObject *self, PyObject *value
 }
 
 static PyObject *
+GeoHourly_get_geotherm_cost_indirect_amount_specified(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_GeoHourly_geotherm_cost_indirect_amount_specified_nget, self->data_ptr);
+}
+
+static int
+GeoHourly_set_geotherm_cost_indirect_amount_specified(VarGroupObject *self, PyObject *value, void *closure)
+{
+	return PySAM_double_setter(value, SAM_GeothermalCosts_GeoHourly_geotherm_cost_indirect_amount_specified_nset, self->data_ptr);
+}
+
+static PyObject *
+GeoHourly_get_geotherm_cost_indirect_calc(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_GeoHourly_geotherm_cost_indirect_calc_nget, self->data_ptr);
+}
+
+static int
+GeoHourly_set_geotherm_cost_indirect_calc(VarGroupObject *self, PyObject *value, void *closure)
+{
+	return PySAM_double_setter(value, SAM_GeothermalCosts_GeoHourly_geotherm_cost_indirect_calc_nset, self->data_ptr);
+}
+
+static PyObject *
 GeoHourly_get_geotherm_cost_inj_cost_curve(VarGroupObject *self, void *closure)
 {
 	return PySAM_double_getter(SAM_GeothermalCosts_GeoHourly_geotherm_cost_inj_cost_curve_nget, self->data_ptr);
@@ -329,6 +413,66 @@ static int
 GeoHourly_set_geotherm_cost_inj_cost_curve_welltype(VarGroupObject *self, PyObject *value, void *closure)
 {
 	return PySAM_double_setter(value, SAM_GeothermalCosts_GeoHourly_geotherm_cost_inj_cost_curve_welltype_nset, self->data_ptr);
+}
+
+static PyObject *
+GeoHourly_get_geotherm_cost_plant_auto_estimate(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_GeoHourly_geotherm_cost_plant_auto_estimate_nget, self->data_ptr);
+}
+
+static int
+GeoHourly_set_geotherm_cost_plant_auto_estimate(VarGroupObject *self, PyObject *value, void *closure)
+{
+	return PySAM_double_setter(value, SAM_GeothermalCosts_GeoHourly_geotherm_cost_plant_auto_estimate_nset, self->data_ptr);
+}
+
+static PyObject *
+GeoHourly_get_geotherm_cost_plant_per_kW_input(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_GeoHourly_geotherm_cost_plant_per_kW_input_nget, self->data_ptr);
+}
+
+static int
+GeoHourly_set_geotherm_cost_plant_per_kW_input(VarGroupObject *self, PyObject *value, void *closure)
+{
+	return PySAM_double_setter(value, SAM_GeothermalCosts_GeoHourly_geotherm_cost_plant_per_kW_input_nset, self->data_ptr);
+}
+
+static PyObject *
+GeoHourly_get_geotherm_cost_plant_total_calc(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_GeoHourly_geotherm_cost_plant_total_calc_nget, self->data_ptr);
+}
+
+static int
+GeoHourly_set_geotherm_cost_plant_total_calc(VarGroupObject *self, PyObject *value, void *closure)
+{
+	return PySAM_double_setter(value, SAM_GeothermalCosts_GeoHourly_geotherm_cost_plant_total_calc_nset, self->data_ptr);
+}
+
+static PyObject *
+GeoHourly_get_geotherm_cost_plm_fixed(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_GeoHourly_geotherm_cost_plm_fixed_nget, self->data_ptr);
+}
+
+static int
+GeoHourly_set_geotherm_cost_plm_fixed(VarGroupObject *self, PyObject *value, void *closure)
+{
+	return PySAM_double_setter(value, SAM_GeothermalCosts_GeoHourly_geotherm_cost_plm_fixed_nset, self->data_ptr);
+}
+
+static PyObject *
+GeoHourly_get_geotherm_cost_plm_percent(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_GeoHourly_geotherm_cost_plm_percent_nget, self->data_ptr);
+}
+
+static int
+GeoHourly_set_geotherm_cost_plm_percent(VarGroupObject *self, PyObject *value, void *closure)
+{
+	return PySAM_double_setter(value, SAM_GeothermalCosts_GeoHourly_geotherm_cost_plm_percent_nset, self->data_ptr);
 }
 
 static PyObject *
@@ -368,6 +512,18 @@ GeoHourly_set_geotherm_cost_prod_cost_curve_welltype(VarGroupObject *self, PyObj
 }
 
 static PyObject *
+GeoHourly_get_geotherm_cost_prod_inj_non_drill(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_GeoHourly_geotherm_cost_prod_inj_non_drill_nget, self->data_ptr);
+}
+
+static int
+GeoHourly_set_geotherm_cost_prod_inj_non_drill(VarGroupObject *self, PyObject *value, void *closure)
+{
+	return PySAM_double_setter(value, SAM_GeothermalCosts_GeoHourly_geotherm_cost_prod_inj_non_drill_nset, self->data_ptr);
+}
+
+static PyObject *
 GeoHourly_get_geotherm_cost_pump_casing_cost(VarGroupObject *self, void *closure)
 {
 	return PySAM_double_getter(SAM_GeothermalCosts_GeoHourly_geotherm_cost_pump_casing_cost_nget, self->data_ptr);
@@ -401,6 +557,66 @@ static int
 GeoHourly_set_geotherm_cost_pump_per_foot(VarGroupObject *self, PyObject *value, void *closure)
 {
 	return PySAM_double_setter(value, SAM_GeothermalCosts_GeoHourly_geotherm_cost_pump_per_foot_nset, self->data_ptr);
+}
+
+static PyObject *
+GeoHourly_get_geotherm_cost_pumping_amount_specified(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_GeoHourly_geotherm_cost_pumping_amount_specified_nget, self->data_ptr);
+}
+
+static int
+GeoHourly_set_geotherm_cost_pumping_amount_specified(VarGroupObject *self, PyObject *value, void *closure)
+{
+	return PySAM_double_setter(value, SAM_GeothermalCosts_GeoHourly_geotherm_cost_pumping_amount_specified_nset, self->data_ptr);
+}
+
+static PyObject *
+GeoHourly_get_geotherm_cost_pumping_calc(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_GeoHourly_geotherm_cost_pumping_calc_nget, self->data_ptr);
+}
+
+static int
+GeoHourly_set_geotherm_cost_pumping_calc(VarGroupObject *self, PyObject *value, void *closure)
+{
+	return PySAM_double_setter(value, SAM_GeothermalCosts_GeoHourly_geotherm_cost_pumping_calc_nset, self->data_ptr);
+}
+
+static PyObject *
+GeoHourly_get_geotherm_cost_recap_specified(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_GeoHourly_geotherm_cost_recap_specified_nget, self->data_ptr);
+}
+
+static int
+GeoHourly_set_geotherm_cost_recap_specified(VarGroupObject *self, PyObject *value, void *closure)
+{
+	return PySAM_double_setter(value, SAM_GeothermalCosts_GeoHourly_geotherm_cost_recap_specified_nset, self->data_ptr);
+}
+
+static PyObject *
+GeoHourly_get_geotherm_cost_recap_use_calc(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_GeoHourly_geotherm_cost_recap_use_calc_nget, self->data_ptr);
+}
+
+static int
+GeoHourly_set_geotherm_cost_recap_use_calc(VarGroupObject *self, PyObject *value, void *closure)
+{
+	return PySAM_double_setter(value, SAM_GeothermalCosts_GeoHourly_geotherm_cost_recap_use_calc_nset, self->data_ptr);
+}
+
+static PyObject *
+GeoHourly_get_geotherm_cost_sales_tax_percent(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_GeoHourly_geotherm_cost_sales_tax_percent_nget, self->data_ptr);
+}
+
+static int
+GeoHourly_set_geotherm_cost_sales_tax_percent(VarGroupObject *self, PyObject *value, void *closure)
+{
+	return PySAM_double_setter(value, SAM_GeothermalCosts_GeoHourly_geotherm_cost_sales_tax_percent_nset, self->data_ptr);
 }
 
 static PyObject *
@@ -488,6 +704,18 @@ GeoHourly_set_ncg_condensate_pump(VarGroupObject *self, PyObject *value, void *c
 }
 
 static PyObject *
+GeoHourly_get_net_plant_output(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_GeoHourly_net_plant_output_nget, self->data_ptr);
+}
+
+static int
+GeoHourly_set_net_plant_output(VarGroupObject *self, PyObject *value, void *closure)
+{
+	return PySAM_double_setter(value, SAM_GeothermalCosts_GeoHourly_net_plant_output_nset, self->data_ptr);
+}
+
+static PyObject *
 GeoHourly_get_num_wells_getem(VarGroupObject *self, void *closure)
 {
 	return PySAM_double_getter(SAM_GeothermalCosts_GeoHourly_num_wells_getem_nget, self->data_ptr);
@@ -533,6 +761,18 @@ static int
 GeoHourly_set_num_wells_getem_prod_failed(VarGroupObject *self, PyObject *value, void *closure)
 {
 	return PySAM_double_setter(value, SAM_GeothermalCosts_GeoHourly_num_wells_getem_prod_failed_nset, self->data_ptr);
+}
+
+static PyObject *
+GeoHourly_get_num_wells_getem_prod_inj_sum(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_GeoHourly_num_wells_getem_prod_inj_sum_nget, self->data_ptr);
+}
+
+static int
+GeoHourly_set_num_wells_getem_prod_inj_sum(VarGroupObject *self, PyObject *value, void *closure)
+{
+	return PySAM_double_setter(value, SAM_GeothermalCosts_GeoHourly_num_wells_getem_prod_inj_sum_nset, self->data_ptr);
 }
 
 static PyObject *
@@ -680,6 +920,18 @@ GeoHourly_set_resource_depth(VarGroupObject *self, PyObject *value, void *closur
 }
 
 static PyObject *
+GeoHourly_get_sales_tax_rate(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_GeoHourly_sales_tax_rate_nget, self->data_ptr);
+}
+
+static int
+GeoHourly_set_sales_tax_rate(VarGroupObject *self, PyObject *value, void *closure)
+{
+	return PySAM_double_setter(value, SAM_GeothermalCosts_GeoHourly_sales_tax_rate_nset, self->data_ptr);
+}
+
+static PyObject *
 GeoHourly_get_spec_vol(VarGroupObject *self, void *closure)
 {
 	return PySAM_double_getter(SAM_GeothermalCosts_GeoHourly_spec_vol_nget, self->data_ptr);
@@ -780,7 +1032,7 @@ static PyGetSetDef GeoHourly_getset[] = {
 	PyDoc_STR("*float*: GF Flow Rate [lb/h]\n\n**Required:**\nRequired if conversion_type=1"),
  	NULL},
 {"calc_drill_costs", (getter)GeoHourly_get_calc_drill_costs,(setter)GeoHourly_set_calc_drill_costs,
-	PyDoc_STR("*float*: Calculate drill costs [0/1]\n\n**Options:**\n0=LargerDiameter,1=SmallerDiameter\n\n**Required:**\nFalse. Automatically set to 0 if not assigned explicitly or loaded from defaults."),
+	PyDoc_STR("*float*: Calculate drill costs [0/1]\n\n**Options:**\n0=LargerDiameter,1=SmallerDiameter\n\n**Required:**\nFalse. Automatically set to 1 if not assigned explicitly or loaded from defaults."),
  	NULL},
 {"condensate_pump_power", (getter)GeoHourly_get_condensate_pump_power,(setter)GeoHourly_set_condensate_pump_power,
 	PyDoc_STR("*float*: hp\n\n**Required:**\nRequired if conversion_type=1"),
@@ -818,6 +1070,21 @@ static PyGetSetDef GeoHourly_getset[] = {
 {"geotherm_cost_conf_num_wells", (getter)GeoHourly_get_geotherm_cost_conf_num_wells,(setter)GeoHourly_set_geotherm_cost_conf_num_wells,
 	PyDoc_STR("*float*: Number of confirmation wells\n\n**Required:**\nRequired if calc_drill_costs=1"),
  	NULL},
+{"geotherm_cost_contingency_percent", (getter)GeoHourly_get_geotherm_cost_contingency_percent,(setter)GeoHourly_set_geotherm_cost_contingency_percent,
+	PyDoc_STR("*float*: Contingency percent [%]"),
+ 	NULL},
+{"geotherm_cost_drilling_amount_specified", (getter)GeoHourly_get_geotherm_cost_drilling_amount_specified,(setter)GeoHourly_set_geotherm_cost_drilling_amount_specified,
+	PyDoc_STR("*float*: Absolute drilling cost input [$]\n\n**Required:**\nRequired if calc_drill_costs=1"),
+ 	NULL},
+{"geotherm_cost_drilling_calc", (getter)GeoHourly_get_geotherm_cost_drilling_calc,(setter)GeoHourly_set_geotherm_cost_drilling_calc,
+	PyDoc_STR("*float*: 0: user specified absolute drilling cost, 1: calculated [$]\n\n**Required:**\nRequired if calc_drill_costs=1"),
+ 	NULL},
+{"geotherm_cost_epc_fixed", (getter)GeoHourly_get_geotherm_cost_epc_fixed,(setter)GeoHourly_set_geotherm_cost_epc_fixed,
+	PyDoc_STR("*float*: EPC fixed cost [$]"),
+ 	NULL},
+{"geotherm_cost_epc_percent", (getter)GeoHourly_get_geotherm_cost_epc_percent,(setter)GeoHourly_set_geotherm_cost_epc_percent,
+	PyDoc_STR("*float*: EPC percent [%]"),
+ 	NULL},
 {"geotherm_cost_expl_lump_sum", (getter)GeoHourly_get_geotherm_cost_expl_lump_sum,(setter)GeoHourly_set_geotherm_cost_expl_lump_sum,
 	PyDoc_STR("*float*: Exploration cost lump sum\n\n**Required:**\nRequired if calc_drill_costs=1"),
  	NULL},
@@ -830,6 +1097,12 @@ static PyGetSetDef GeoHourly_getset[] = {
 {"geotherm_cost_expl_num_wells", (getter)GeoHourly_get_geotherm_cost_expl_num_wells,(setter)GeoHourly_set_geotherm_cost_expl_num_wells,
 	PyDoc_STR("*float*: Number of exploration wells\n\n**Required:**\nRequired if calc_drill_costs=1"),
  	NULL},
+{"geotherm_cost_indirect_amount_specified", (getter)GeoHourly_get_geotherm_cost_indirect_amount_specified,(setter)GeoHourly_set_geotherm_cost_indirect_amount_specified,
+	PyDoc_STR("*float*: Absolute indirect cost input [$]"),
+ 	NULL},
+{"geotherm_cost_indirect_calc", (getter)GeoHourly_get_geotherm_cost_indirect_calc,(setter)GeoHourly_set_geotherm_cost_indirect_calc,
+	PyDoc_STR("*float*: 0: user specified absolute indirect cost, 1: calculated"),
+ 	NULL},
 {"geotherm_cost_inj_cost_curve", (getter)GeoHourly_get_geotherm_cost_inj_cost_curve,(setter)GeoHourly_set_geotherm_cost_inj_cost_curve,
 	PyDoc_STR("*float*: Injection well diameter type [0/1]\n\n**Options:**\n0=LargerDiameter,1=SmallerDiameter\n\n**Required:**\nRequired if calc_drill_costs=1"),
  	NULL},
@@ -838,6 +1111,21 @@ static PyGetSetDef GeoHourly_getset[] = {
  	NULL},
 {"geotherm_cost_inj_cost_curve_welltype", (getter)GeoHourly_get_geotherm_cost_inj_cost_curve_welltype,(setter)GeoHourly_set_geotherm_cost_inj_cost_curve_welltype,
 	PyDoc_STR("*float*: Injection well type [0/1]\n\n**Required:**\nRequired if calc_drill_costs=1"),
+ 	NULL},
+{"geotherm_cost_plant_auto_estimate", (getter)GeoHourly_get_geotherm_cost_plant_auto_estimate,(setter)GeoHourly_set_geotherm_cost_plant_auto_estimate,
+	PyDoc_STR("*float*: 0: use user input cost; 1: use getem calcs [0/1]"),
+ 	NULL},
+{"geotherm_cost_plant_per_kW_input", (getter)GeoHourly_get_geotherm_cost_plant_per_kW_input,(setter)GeoHourly_set_geotherm_cost_plant_per_kW_input,
+	PyDoc_STR("*float*: user input for relative plant cost [$/kWe]"),
+ 	NULL},
+{"geotherm_cost_plant_total_calc", (getter)GeoHourly_get_geotherm_cost_plant_total_calc,(setter)GeoHourly_set_geotherm_cost_plant_total_calc,
+	PyDoc_STR("*float*: 0: user specificed absolute plant cost, 1: calculated"),
+ 	NULL},
+{"geotherm_cost_plm_fixed", (getter)GeoHourly_get_geotherm_cost_plm_fixed,(setter)GeoHourly_set_geotherm_cost_plm_fixed,
+	PyDoc_STR("*float*: Project-land-misc fixed cost [$]"),
+ 	NULL},
+{"geotherm_cost_plm_percent", (getter)GeoHourly_get_geotherm_cost_plm_percent,(setter)GeoHourly_set_geotherm_cost_plm_percent,
+	PyDoc_STR("*float*: Project-land-misc percent [%]"),
  	NULL},
 {"geotherm_cost_prod_cost_curve", (getter)GeoHourly_get_geotherm_cost_prod_cost_curve,(setter)GeoHourly_set_geotherm_cost_prod_cost_curve,
 	PyDoc_STR("*float*: Production well diameter type [0/1]\n\n**Options:**\n0=LargerDiameter,1=SmallerDiameter\n\n**Required:**\nRequired if calc_drill_costs=1"),
@@ -848,6 +1136,9 @@ static PyGetSetDef GeoHourly_getset[] = {
 {"geotherm_cost_prod_cost_curve_welltype", (getter)GeoHourly_get_geotherm_cost_prod_cost_curve_welltype,(setter)GeoHourly_set_geotherm_cost_prod_cost_curve_welltype,
 	PyDoc_STR("*float*: Production well type [0/1]\n\n**Required:**\nRequired if calc_drill_costs=1"),
  	NULL},
+{"geotherm_cost_prod_inj_non_drill", (getter)GeoHourly_get_geotherm_cost_prod_inj_non_drill,(setter)GeoHourly_set_geotherm_cost_prod_inj_non_drill,
+	PyDoc_STR("*float*: Non drilling cost for prod and inj well [$]\n\n**Options:**\n0=LargerDiameter,1=SmallerDiameter\n\n**Required:**\nRequired if calc_drill_costs=1"),
+ 	NULL},
 {"geotherm_cost_pump_casing_cost", (getter)GeoHourly_get_geotherm_cost_pump_casing_cost,(setter)GeoHourly_set_geotherm_cost_pump_casing_cost,
 	PyDoc_STR("*float*: Pump casing cost per foot [$/ft]"),
  	NULL},
@@ -857,14 +1148,29 @@ static PyGetSetDef GeoHourly_getset[] = {
 {"geotherm_cost_pump_per_foot", (getter)GeoHourly_get_geotherm_cost_pump_per_foot,(setter)GeoHourly_set_geotherm_cost_pump_per_foot,
 	PyDoc_STR("*float*: Pump cost per foot [$/ft]"),
  	NULL},
+{"geotherm_cost_pumping_amount_specified", (getter)GeoHourly_get_geotherm_cost_pumping_amount_specified,(setter)GeoHourly_set_geotherm_cost_pumping_amount_specified,
+	PyDoc_STR("*float*: Absolute pump cost input [$]"),
+ 	NULL},
+{"geotherm_cost_pumping_calc", (getter)GeoHourly_get_geotherm_cost_pumping_calc,(setter)GeoHourly_set_geotherm_cost_pumping_calc,
+	PyDoc_STR("*float*: 0: user specified absolute pump cost, 1: calculated"),
+ 	NULL},
+{"geotherm_cost_recap_specified", (getter)GeoHourly_get_geotherm_cost_recap_specified,(setter)GeoHourly_set_geotherm_cost_recap_specified,
+	PyDoc_STR("*float*: Absolute recap cost input [$]"),
+ 	NULL},
+{"geotherm_cost_recap_use_calc", (getter)GeoHourly_get_geotherm_cost_recap_use_calc,(setter)GeoHourly_set_geotherm_cost_recap_use_calc,
+	PyDoc_STR("*float*: 0: user specified absolute recap cost, 1: calculated"),
+ 	NULL},
+{"geotherm_cost_sales_tax_percent", (getter)GeoHourly_get_geotherm_cost_sales_tax_percent,(setter)GeoHourly_set_geotherm_cost_sales_tax_percent,
+	PyDoc_STR("*float*: Percent of direct cost to which sales tax is applied [%]"),
+ 	NULL},
 {"geotherm_cost_stim_non_drill", (getter)GeoHourly_get_geotherm_cost_stim_non_drill,(setter)GeoHourly_set_geotherm_cost_stim_non_drill,
 	PyDoc_STR("*float*: Stimulation non drilling costs [$]\n\n**Required:**\nRequired if calc_drill_costs=1"),
  	NULL},
 {"gross_cost_output", (getter)GeoHourly_get_gross_cost_output,(setter)GeoHourly_set_gross_cost_output,
-	PyDoc_STR("*float*: Gross output from GETEM for cost calculations [kW]\n\n**Required:**\nTrue"),
+	PyDoc_STR("*float*: Gross output from GETEM for cost calculations [kWe]\n\n**Required:**\nTrue"),
  	NULL},
 {"gross_output", (getter)GeoHourly_get_gross_output,(setter)GeoHourly_set_gross_output,
-	PyDoc_STR("*float*: Gross output from GETEM [MW]\n\n**Required:**\nTrue"),
+	PyDoc_STR("*float*: Gross output from GETEM [MWe]\n\n**Required:**\nTrue"),
  	NULL},
 {"hp_flash_pressure", (getter)GeoHourly_get_hp_flash_pressure,(setter)GeoHourly_set_hp_flash_pressure,
 	PyDoc_STR("*float*: HP Flash Pressure [psia]\n\n**Required:**\nRequired if conversion_type=1"),
@@ -878,6 +1184,9 @@ static PyGetSetDef GeoHourly_getset[] = {
 {"ncg_condensate_pump", (getter)GeoHourly_get_ncg_condensate_pump,(setter)GeoHourly_set_ncg_condensate_pump,
 	PyDoc_STR("*float*: Condensate Pump Work [kW]\n\n**Required:**\nRequired if conversion_type=1"),
  	NULL},
+{"net_plant_output", (getter)GeoHourly_get_net_plant_output,(setter)GeoHourly_set_net_plant_output,
+	PyDoc_STR("*float*: Net plant power to grid; net sales in GETEM [MWe]\n\n**Required:**\nTrue"),
+ 	NULL},
 {"num_wells_getem", (getter)GeoHourly_get_num_wells_getem,(setter)GeoHourly_set_num_wells_getem,
 	PyDoc_STR("*float*: Number of production wells required"),
  	NULL},
@@ -885,13 +1194,16 @@ static PyGetSetDef GeoHourly_getset[] = {
 	PyDoc_STR("*float*: Number of drilled injection wells [0/1]\n\n**Options:**\n0=LargerDiameter,1=SmallerDiameter"),
  	NULL},
 {"num_wells_getem_prod_drilled", (getter)GeoHourly_get_num_wells_getem_prod_drilled,(setter)GeoHourly_set_num_wells_getem_prod_drilled,
-	PyDoc_STR("*float*: Number of drilled production wells [0/1]\n\n**Options:**\n0=LargerDiameter,1=SmallerDiameter"),
+	PyDoc_STR("*float*: Number of drilled production wells"),
  	NULL},
 {"num_wells_getem_prod_failed", (getter)GeoHourly_get_num_wells_getem_prod_failed,(setter)GeoHourly_set_num_wells_getem_prod_failed,
-	PyDoc_STR("*float*: Number of failed production wells [0/1]\n\n**Options:**\n0=LargerDiameter,1=SmallerDiameter"),
+	PyDoc_STR("*float*: Number of failed production wells"),
+ 	NULL},
+{"num_wells_getem_prod_inj_sum", (getter)GeoHourly_get_num_wells_getem_prod_inj_sum,(setter)GeoHourly_set_num_wells_getem_prod_inj_sum,
+	PyDoc_STR("*float*: Sum of production and injection drilled wells"),
  	NULL},
 {"ppi_base_year", (getter)GeoHourly_get_ppi_base_year,(setter)GeoHourly_set_ppi_base_year,
-	PyDoc_STR("*float*: PPI Base Year\n\n**Required:**\nFalse. Automatically set to 19 if not assigned explicitly or loaded from defaults."),
+	PyDoc_STR("*float*: PPI Base Year"),
  	NULL},
 {"pressure_ratio_1", (getter)GeoHourly_get_pressure_ratio_1,(setter)GeoHourly_set_pressure_ratio_1,
 	PyDoc_STR("*float*: Suction Steam Ratio 1\n\n**Required:**\nRequired if conversion_type=1"),
@@ -925,6 +1237,9 @@ static PyGetSetDef GeoHourly_getset[] = {
  	NULL},
 {"resource_depth", (getter)GeoHourly_get_resource_depth,(setter)GeoHourly_set_resource_depth,
 	PyDoc_STR("*float*: Resource Depth [m]\n\n**Required:**\nRequired if calc_drill_costs=1"),
+ 	NULL},
+{"sales_tax_rate", (getter)GeoHourly_get_sales_tax_rate,(setter)GeoHourly_set_sales_tax_rate,
+	PyDoc_STR("*float*: Sales tax rate [%]"),
  	NULL},
 {"spec_vol", (getter)GeoHourly_get_spec_vol,(setter)GeoHourly_set_spec_vol,
 	PyDoc_STR("*float*: Specific Volume [cft/lb]\n\n**Required:**\nRequired if conversion_type=1"),
@@ -987,6 +1302,280 @@ static PyTypeObject GeoHourly_Type = {
 		GeoHourly_methods,         /*tp_methods*/
 		0,                          /*tp_members*/
 		GeoHourly_getset,          /*tp_getset*/
+		0,                          /*tp_base*/
+		0,                          /*tp_dict*/
+		0,                          /*tp_descr_get*/
+		0,                          /*tp_descr_set*/
+		0,                          /*tp_dictofnset*/
+		0,                          /*tp_init*/
+		0,                          /*tp_alloc*/
+		0,             /*tp_new*/
+		0,                          /*tp_free*/
+		0,                          /*tp_is_gc*/
+};
+
+
+/*
+ * FinancialModel Group
+ */ 
+
+static PyTypeObject FinancialModel_Type;
+
+static PyObject *
+FinancialModel_new(SAM_GeothermalCosts data_ptr)
+{
+	PyObject* new_obj = FinancialModel_Type.tp_alloc(&FinancialModel_Type,0);
+
+	VarGroupObject* FinancialModel_obj = (VarGroupObject*)new_obj;
+
+	FinancialModel_obj->data_ptr = (SAM_table)data_ptr;
+
+	return new_obj;
+}
+
+/* FinancialModel methods */
+
+static PyObject *
+FinancialModel_assign(VarGroupObject *self, PyObject *args)
+{
+	PyObject* dict;
+	if (!PyArg_ParseTuple(args, "O:assign", &dict)){
+		return NULL;
+	}
+
+	if (!PySAM_assign_from_dict(self->data_ptr, dict, "GeothermalCosts", "FinancialModel")){
+		return NULL;
+	}
+
+	Py_INCREF(Py_None);
+	return Py_None;
+}
+
+static PyObject *
+FinancialModel_replace(VarGroupObject *self, PyObject *args)
+{
+	PyObject* dict;
+	if (!PyArg_ParseTuple(args, "O:assign", &dict)){
+		return NULL;
+	}
+	PyTypeObject* tp = &FinancialModel_Type;
+
+	if (!PySAM_replace_from_dict(tp, self->data_ptr, dict, "GeothermalCosts", "FinancialModel")){
+		return NULL;
+	}
+
+	Py_INCREF(Py_None);
+	return Py_None;
+}
+
+static PyObject *
+FinancialModel_export(VarGroupObject *self, PyObject *args)
+{
+	PyTypeObject* tp = &FinancialModel_Type;
+	PyObject* dict = PySAM_export_to_dict((PyObject *) self, tp);
+	return dict;
+}
+
+static PyMethodDef FinancialModel_methods[] = {
+		{"assign",            (PyCFunction)FinancialModel_assign,  METH_VARARGS,
+			PyDoc_STR("assign(dict) -> None\n Assign attributes from dictionary, overwriting but not removing values.\n\n``FinancialModel_vals = { var: val, ...}``")},
+		{"replace",            (PyCFunction)FinancialModel_replace,  METH_VARARGS,
+			PyDoc_STR("replace(dict) -> None\n Replace attributes from dictionary, unassigning values not present in input ``dict``.\n\n``FinancialModel_vals = { var: val, ...}``")},
+		{"export",            (PyCFunction)FinancialModel_export,  METH_VARARGS,
+			PyDoc_STR("export() -> dict\n Export attributes into dictionary.")},
+		{NULL,              NULL}           /* sentinel */
+};
+
+static PyObject *
+FinancialModel_get_geo_financial_model(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_FinancialModel_geo_financial_model_nget, self->data_ptr);
+}
+
+static int
+FinancialModel_set_geo_financial_model(VarGroupObject *self, PyObject *value, void *closure)
+{
+	return PySAM_double_setter(value, SAM_GeothermalCosts_FinancialModel_geo_financial_model_nset, self->data_ptr);
+}
+
+static PyGetSetDef FinancialModel_getset[] = {
+{"geo_financial_model", (getter)FinancialModel_get_geo_financial_model,(setter)FinancialModel_set_geo_financial_model,
+	PyDoc_STR("*float*:  [1-8]\n\n**Constraints:**\nINTEGER,MIN=0\n\n**Required:**\nFalse. Automatically set to 1 if not assigned explicitly or loaded from defaults."),
+ 	NULL},
+	{NULL}  /* Sentinel */
+};
+
+static PyTypeObject FinancialModel_Type = {
+		/* The ob_type field must be initialized in the module init function
+		 * to be portable to Windows without using C++. */
+		PyVarObject_HEAD_INIT(NULL, 0)
+		"GeothermalCosts.FinancialModel",             /*tp_name*/
+		sizeof(VarGroupObject),          /*tp_basicsize*/
+		0,                          /*tp_itemsize*/
+		/* methods */
+		0,    /*tp_dealloc*/
+		0,                          /*tp_print*/
+		(getattrfunc)0,             /*tp_getattr*/
+		0,                          /*tp_setattr*/
+		0,                          /*tp_reserved*/
+		0,                          /*tp_repr*/
+		0,                          /*tp_as_number*/
+		0,                          /*tp_as_sequence*/
+		0,                          /*tp_as_mapping*/
+		0,                          /*tp_hash*/
+		0,                          /*tp_call*/
+		0,                          /*tp_str*/
+		0,                          /*tp_getattro*/
+		0,                          /*tp_setattro*/
+		0,                          /*tp_as_buffer*/
+		Py_TPFLAGS_DEFAULT,         /*tp_flags*/
+		0,                          /*tp_doc*/
+		0,                          /*tp_traverse*/
+		0,                          /*tp_clear*/
+		0,                          /*tp_richcompare*/
+		0,                          /*tp_weaklistofnset*/
+		0,                          /*tp_iter*/
+		0,                          /*tp_iternext*/
+		FinancialModel_methods,         /*tp_methods*/
+		0,                          /*tp_members*/
+		FinancialModel_getset,          /*tp_getset*/
+		0,                          /*tp_base*/
+		0,                          /*tp_dict*/
+		0,                          /*tp_descr_get*/
+		0,                          /*tp_descr_set*/
+		0,                          /*tp_dictofnset*/
+		0,                          /*tp_init*/
+		0,                          /*tp_alloc*/
+		0,             /*tp_new*/
+		0,                          /*tp_free*/
+		0,                          /*tp_is_gc*/
+};
+
+
+/*
+ * Common Group
+ */ 
+
+static PyTypeObject Common_Type;
+
+static PyObject *
+Common_new(SAM_GeothermalCosts data_ptr)
+{
+	PyObject* new_obj = Common_Type.tp_alloc(&Common_Type,0);
+
+	VarGroupObject* Common_obj = (VarGroupObject*)new_obj;
+
+	Common_obj->data_ptr = (SAM_table)data_ptr;
+
+	return new_obj;
+}
+
+/* Common methods */
+
+static PyObject *
+Common_assign(VarGroupObject *self, PyObject *args)
+{
+	PyObject* dict;
+	if (!PyArg_ParseTuple(args, "O:assign", &dict)){
+		return NULL;
+	}
+
+	if (!PySAM_assign_from_dict(self->data_ptr, dict, "GeothermalCosts", "Common")){
+		return NULL;
+	}
+
+	Py_INCREF(Py_None);
+	return Py_None;
+}
+
+static PyObject *
+Common_replace(VarGroupObject *self, PyObject *args)
+{
+	PyObject* dict;
+	if (!PyArg_ParseTuple(args, "O:assign", &dict)){
+		return NULL;
+	}
+	PyTypeObject* tp = &Common_Type;
+
+	if (!PySAM_replace_from_dict(tp, self->data_ptr, dict, "GeothermalCosts", "Common")){
+		return NULL;
+	}
+
+	Py_INCREF(Py_None);
+	return Py_None;
+}
+
+static PyObject *
+Common_export(VarGroupObject *self, PyObject *args)
+{
+	PyTypeObject* tp = &Common_Type;
+	PyObject* dict = PySAM_export_to_dict((PyObject *) self, tp);
+	return dict;
+}
+
+static PyMethodDef Common_methods[] = {
+		{"assign",            (PyCFunction)Common_assign,  METH_VARARGS,
+			PyDoc_STR("assign(dict) -> None\n Assign attributes from dictionary, overwriting but not removing values.\n\n``Common_vals = { var: val, ...}``")},
+		{"replace",            (PyCFunction)Common_replace,  METH_VARARGS,
+			PyDoc_STR("replace(dict) -> None\n Replace attributes from dictionary, unassigning values not present in input ``dict``.\n\n``Common_vals = { var: val, ...}``")},
+		{"export",            (PyCFunction)Common_export,  METH_VARARGS,
+			PyDoc_STR("export() -> dict\n Export attributes into dictionary.")},
+		{NULL,              NULL}           /* sentinel */
+};
+
+static PyObject *
+Common_get_geotherm_cost_plant_total_amount_specified(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_Common_geotherm_cost_plant_total_amount_specified_nget, self->data_ptr);
+}
+
+static int
+Common_set_geotherm_cost_plant_total_amount_specified(VarGroupObject *self, PyObject *value, void *closure)
+{
+	return PySAM_double_setter(value, SAM_GeothermalCosts_Common_geotherm_cost_plant_total_amount_specified_nset, self->data_ptr);
+}
+
+static PyGetSetDef Common_getset[] = {
+{"geotherm_cost_plant_total_amount_specified", (getter)Common_get_geotherm_cost_plant_total_amount_specified,(setter)Common_set_geotherm_cost_plant_total_amount_specified,
+	PyDoc_STR("*float*: Absolute plant cost input [$]\n\n**Info:**\nGeoHourly"),
+ 	NULL},
+	{NULL}  /* Sentinel */
+};
+
+static PyTypeObject Common_Type = {
+		/* The ob_type field must be initialized in the module init function
+		 * to be portable to Windows without using C++. */
+		PyVarObject_HEAD_INIT(NULL, 0)
+		"GeothermalCosts.Common",             /*tp_name*/
+		sizeof(VarGroupObject),          /*tp_basicsize*/
+		0,                          /*tp_itemsize*/
+		/* methods */
+		0,    /*tp_dealloc*/
+		0,                          /*tp_print*/
+		(getattrfunc)0,             /*tp_getattr*/
+		0,                          /*tp_setattr*/
+		0,                          /*tp_reserved*/
+		0,                          /*tp_repr*/
+		0,                          /*tp_as_number*/
+		0,                          /*tp_as_sequence*/
+		0,                          /*tp_as_mapping*/
+		0,                          /*tp_hash*/
+		0,                          /*tp_call*/
+		0,                          /*tp_str*/
+		0,                          /*tp_getattro*/
+		0,                          /*tp_setattro*/
+		0,                          /*tp_as_buffer*/
+		Py_TPFLAGS_DEFAULT,         /*tp_flags*/
+		0,                          /*tp_doc*/
+		0,                          /*tp_traverse*/
+		0,                          /*tp_clear*/
+		0,                          /*tp_richcompare*/
+		0,                          /*tp_weaklistofnset*/
+		0,                          /*tp_iter*/
+		0,                          /*tp_iternext*/
+		Common_methods,         /*tp_methods*/
+		0,                          /*tp_members*/
+		Common_getset,          /*tp_getset*/
 		0,                          /*tp_base*/
 		0,                          /*tp_dict*/
 		0,                          /*tp_descr_get*/
@@ -1108,15 +1697,33 @@ Outputs_get_conf_total_cost(VarGroupObject *self, void *closure)
 }
 
 static PyObject *
+Outputs_get_contingency_cost(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_Outputs_contingency_cost_nget, self->data_ptr);
+}
+
+static PyObject *
 Outputs_get_engineering_cost(VarGroupObject *self, void *closure)
 {
 	return PySAM_double_getter(SAM_GeothermalCosts_Outputs_engineering_cost_nget, self->data_ptr);
 }
 
 static PyObject *
+Outputs_get_epc_total_cost(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_Outputs_epc_total_cost_nget, self->data_ptr);
+}
+
+static PyObject *
 Outputs_get_expl_drilling_cost(VarGroupObject *self, void *closure)
 {
 	return PySAM_double_getter(SAM_GeothermalCosts_Outputs_expl_drilling_cost_nget, self->data_ptr);
+}
+
+static PyObject *
+Outputs_get_expl_per_well_cost(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_Outputs_expl_per_well_cost_nget, self->data_ptr);
 }
 
 static PyObject *
@@ -1132,9 +1739,9 @@ Outputs_get_field_gathering_num_wells(VarGroupObject *self, void *closure)
 }
 
 static PyObject *
-Outputs_get_indirect_pump_cost(VarGroupObject *self, void *closure)
+Outputs_get_indirect_cost(VarGroupObject *self, void *closure)
 {
-	return PySAM_double_getter(SAM_GeothermalCosts_Outputs_indirect_pump_cost_nget, self->data_ptr);
+	return PySAM_double_getter(SAM_GeothermalCosts_Outputs_indirect_cost_nget, self->data_ptr);
 }
 
 static PyObject *
@@ -1174,9 +1781,27 @@ Outputs_get_inj_well_cost(VarGroupObject *self, void *closure)
 }
 
 static PyObject *
+Outputs_get_installed_cost_per_kW(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_Outputs_installed_cost_per_kW_nget, self->data_ptr);
+}
+
+static PyObject *
 Outputs_get_piping_cost_per_well(VarGroupObject *self, void *closure)
 {
 	return PySAM_double_getter(SAM_GeothermalCosts_Outputs_piping_cost_per_well_nget, self->data_ptr);
+}
+
+static PyObject *
+Outputs_get_plm_total_cost(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_Outputs_plm_total_cost_nget, self->data_ptr);
+}
+
+static PyObject *
+Outputs_get_prod_inj_total_cost(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_Outputs_prod_inj_total_cost_nget, self->data_ptr);
 }
 
 static PyObject *
@@ -1216,6 +1841,12 @@ Outputs_get_pump_only_cost(VarGroupObject *self, void *closure)
 }
 
 static PyObject *
+Outputs_get_sales_tax_cost(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_Outputs_sales_tax_cost_nget, self->data_ptr);
+}
+
+static PyObject *
 Outputs_get_stim_cost_non_drill(VarGroupObject *self, void *closure)
 {
 	return PySAM_double_getter(SAM_GeothermalCosts_Outputs_stim_cost_non_drill_nget, self->data_ptr);
@@ -1234,9 +1865,39 @@ Outputs_get_stim_total_cost(VarGroupObject *self, void *closure)
 }
 
 static PyObject *
+Outputs_get_sum_prod_inj_total_cost(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_Outputs_sum_prod_inj_total_cost_nget, self->data_ptr);
+}
+
+static PyObject *
+Outputs_get_system_recapitalization_cost(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_Outputs_system_recapitalization_cost_nget, self->data_ptr);
+}
+
+static PyObject *
+Outputs_get_total_capital_cost(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_Outputs_total_capital_cost_nget, self->data_ptr);
+}
+
+static PyObject *
+Outputs_get_total_direct_cost(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_Outputs_total_direct_cost_nget, self->data_ptr);
+}
+
+static PyObject *
 Outputs_get_total_drilling_cost(VarGroupObject *self, void *closure)
 {
 	return PySAM_double_getter(SAM_GeothermalCosts_Outputs_total_drilling_cost_nget, self->data_ptr);
+}
+
+static PyObject *
+Outputs_get_total_drilling_cost_used(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_Outputs_total_drilling_cost_used_nget, self->data_ptr);
 }
 
 static PyObject *
@@ -1258,6 +1919,24 @@ Outputs_get_total_gathering_cost(VarGroupObject *self, void *closure)
 }
 
 static PyObject *
+Outputs_get_total_installed_cost(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_Outputs_total_installed_cost_nget, self->data_ptr);
+}
+
+static PyObject *
+Outputs_get_total_plant_cost(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_Outputs_total_plant_cost_nget, self->data_ptr);
+}
+
+static PyObject *
+Outputs_get_total_plant_cost_used(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_Outputs_total_plant_cost_used_nget, self->data_ptr);
+}
+
+static PyObject *
 Outputs_get_total_pump_cost(VarGroupObject *self, void *closure)
 {
 	return PySAM_double_getter(SAM_GeothermalCosts_Outputs_total_pump_cost_nget, self->data_ptr);
@@ -1267,6 +1946,12 @@ static PyObject *
 Outputs_get_total_pump_gathering_cost(VarGroupObject *self, void *closure)
 {
 	return PySAM_double_getter(SAM_GeothermalCosts_Outputs_total_pump_gathering_cost_nget, self->data_ptr);
+}
+
+static PyObject *
+Outputs_get_total_pump_gathering_cost_used(VarGroupObject *self, void *closure)
+{
+	return PySAM_double_getter(SAM_GeothermalCosts_Outputs_total_pump_gathering_cost_used_nget, self->data_ptr);
 }
 
 static PyObject *
@@ -1294,11 +1979,20 @@ static PyGetSetDef Outputs_getset[] = {
 {"conf_total_cost", (getter)Outputs_get_conf_total_cost,(setter)0,
 	PyDoc_STR("*float*: Confirmation total costs [$]"),
  	NULL},
+{"contingency_cost", (getter)Outputs_get_contingency_cost,(setter)0,
+	PyDoc_STR("*float*: Contigency cost calculated from total less well cost [$]"),
+ 	NULL},
 {"engineering_cost", (getter)Outputs_get_engineering_cost,(setter)0,
 	PyDoc_STR("*float*: Engineering cost [$]"),
  	NULL},
+{"epc_total_cost", (getter)Outputs_get_epc_total_cost,(setter)0,
+	PyDoc_STR("*float*: Total EPC cost [$]"),
+ 	NULL},
 {"expl_drilling_cost", (getter)Outputs_get_expl_drilling_cost,(setter)0,
 	PyDoc_STR("*float*: Exploration drilling costs [$]"),
+ 	NULL},
+{"expl_per_well_cost", (getter)Outputs_get_expl_per_well_cost,(setter)0,
+	PyDoc_STR("*float*: Exploration cost per production well [$/well]"),
  	NULL},
 {"expl_total_cost", (getter)Outputs_get_expl_total_cost,(setter)0,
 	PyDoc_STR("*float*: Exploration total costs [$]"),
@@ -1306,8 +2000,8 @@ static PyGetSetDef Outputs_getset[] = {
 {"field_gathering_num_wells", (getter)Outputs_get_field_gathering_num_wells,(setter)0,
 	PyDoc_STR("*float*: Field gathering system number of wells [wells]"),
  	NULL},
-{"indirect_pump_cost", (getter)Outputs_get_indirect_pump_cost,(setter)0,
-	PyDoc_STR("*float*: Number of injection pumps"),
+{"indirect_cost", (getter)Outputs_get_indirect_cost,(setter)0,
+	PyDoc_STR("*float*: Total indirect cost [$]"),
  	NULL},
 {"indirect_pump_gathering_cost", (getter)Outputs_get_indirect_pump_gathering_cost,(setter)0,
 	PyDoc_STR("*float*: Indirect pump and field gathering cost [$]"),
@@ -1327,8 +2021,17 @@ static PyGetSetDef Outputs_getset[] = {
 {"inj_well_cost", (getter)Outputs_get_inj_well_cost,(setter)0,
 	PyDoc_STR("*float*: Injection cost per well [$/well]"),
  	NULL},
+{"installed_cost_per_kW", (getter)Outputs_get_installed_cost_per_kW,(setter)0,
+	PyDoc_STR("*float*: Total installed cost per kW of net plant output [$/kWe]"),
+ 	NULL},
 {"piping_cost_per_well", (getter)Outputs_get_piping_cost_per_well,(setter)0,
 	PyDoc_STR("*float*: Surface piping cost per well [$/well]"),
+ 	NULL},
+{"plm_total_cost", (getter)Outputs_get_plm_total_cost,(setter)0,
+	PyDoc_STR("*float*: Total PLM cost [$]"),
+ 	NULL},
+{"prod_inj_total_cost", (getter)Outputs_get_prod_inj_total_cost,(setter)0,
+	PyDoc_STR("*float*: Sum drilling cost plus non-drilling well costs [$]"),
  	NULL},
 {"prod_pump_cost", (getter)Outputs_get_prod_pump_cost,(setter)0,
 	PyDoc_STR("*float*: Production pump system cost [$]"),
@@ -1348,6 +2051,9 @@ static PyGetSetDef Outputs_getset[] = {
 {"pump_only_cost", (getter)Outputs_get_pump_only_cost,(setter)0,
 	PyDoc_STR("*float*: Production pump cost per well [$/well]"),
  	NULL},
+{"sales_tax_cost", (getter)Outputs_get_sales_tax_cost,(setter)0,
+	PyDoc_STR("*float*: Total sales tax cost [$]"),
+ 	NULL},
 {"stim_cost_non_drill", (getter)Outputs_get_stim_cost_non_drill,(setter)0,
 	PyDoc_STR("*float*: Non-drilling stimulation costs [$]"),
  	NULL},
@@ -1357,8 +2063,23 @@ static PyGetSetDef Outputs_getset[] = {
 {"stim_total_cost", (getter)Outputs_get_stim_total_cost,(setter)0,
 	PyDoc_STR("*float*: Stimulation Total costs [$]"),
  	NULL},
+{"sum_prod_inj_total_cost", (getter)Outputs_get_sum_prod_inj_total_cost,(setter)0,
+	PyDoc_STR("*float*: Sum of total production and injection well system cost [$]"),
+ 	NULL},
+{"system_recapitalization_cost", (getter)Outputs_get_system_recapitalization_cost,(setter)0,
+	PyDoc_STR("*float*: Recapitalization cost used in downstream fin calcs [$]"),
+ 	NULL},
+{"total_capital_cost", (getter)Outputs_get_total_capital_cost,(setter)0,
+	PyDoc_STR("*float*: Total capital cost [$]"),
+ 	NULL},
+{"total_direct_cost", (getter)Outputs_get_total_direct_cost,(setter)0,
+	PyDoc_STR("*float*: Total direct cost [$]"),
+ 	NULL},
 {"total_drilling_cost", (getter)Outputs_get_total_drilling_cost,(setter)0,
 	PyDoc_STR("*float*: Total drilling cost [$]"),
+ 	NULL},
+{"total_drilling_cost_used", (getter)Outputs_get_total_drilling_cost_used,(setter)0,
+	PyDoc_STR("*float*: Total drilling cost used in total installed cost [$]"),
  	NULL},
 {"total_drilling_permitting", (getter)Outputs_get_total_drilling_permitting,(setter)0,
 	PyDoc_STR("*float*: Drilling permitting total costs [$]"),
@@ -1369,11 +2090,23 @@ static PyGetSetDef Outputs_getset[] = {
 {"total_gathering_cost", (getter)Outputs_get_total_gathering_cost,(setter)0,
 	PyDoc_STR("*float*: Total gathering well cost [$]"),
  	NULL},
+{"total_installed_cost", (getter)Outputs_get_total_installed_cost,(setter)0,
+	PyDoc_STR("*float*: Total installed cost [$]"),
+ 	NULL},
+{"total_plant_cost", (getter)Outputs_get_total_plant_cost,(setter)0,
+	PyDoc_STR("*float*: Power plant cost - calculated [$]"),
+ 	NULL},
+{"total_plant_cost_used", (getter)Outputs_get_total_plant_cost_used,(setter)0,
+	PyDoc_STR("*float*: Power plant cost used in total installed cost [$]"),
+ 	NULL},
 {"total_pump_cost", (getter)Outputs_get_total_pump_cost,(setter)0,
 	PyDoc_STR("*float*: Total pumping cost [$]"),
  	NULL},
 {"total_pump_gathering_cost", (getter)Outputs_get_total_pump_gathering_cost,(setter)0,
 	PyDoc_STR("*float*: Total pump and field gathering system cost [$]"),
+ 	NULL},
+{"total_pump_gathering_cost_used", (getter)Outputs_get_total_pump_gathering_cost_used,(setter)0,
+	PyDoc_STR("*float*: Total pump and field gathering system cost used in total installed cost [$]"),
  	NULL},
 {"total_surface_equipment_cost", (getter)Outputs_get_total_surface_equipment_cost,(setter)0,
 	PyDoc_STR("*float*: Total surface equipment cost [$]"),
@@ -1444,6 +2177,14 @@ newGeothermalCostsObject(void* data_ptr)
 	PyObject* GeoHourly_obj = GeoHourly_new(self->data_ptr);
 	PyDict_SetItemString(attr_dict, "GeoHourly", GeoHourly_obj);
 	Py_DECREF(GeoHourly_obj);
+
+	PyObject* FinancialModel_obj = FinancialModel_new(self->data_ptr);
+	PyDict_SetItemString(attr_dict, "FinancialModel", FinancialModel_obj);
+	Py_DECREF(FinancialModel_obj);
+
+	PyObject* Common_obj = Common_new(self->data_ptr);
+	PyDict_SetItemString(attr_dict, "Common", Common_obj);
+	Py_DECREF(Common_obj);
 
 	PyObject* Outputs_obj = Outputs_new(self->data_ptr);
 	PyDict_SetItemString(attr_dict, "Outputs", Outputs_obj);
@@ -1744,6 +2485,20 @@ GeothermalCostsModule_exec(PyObject *m)
 				"GeoHourly",
 				(PyObject*)&GeoHourly_Type);
 	Py_DECREF(&GeoHourly_Type);
+
+	/// Add the FinancialModel type object to GeothermalCosts_Type
+	if (PyType_Ready(&FinancialModel_Type) < 0) { goto fail; }
+	PyDict_SetItemString(GeothermalCosts_Type.tp_dict,
+				"FinancialModel",
+				(PyObject*)&FinancialModel_Type);
+	Py_DECREF(&FinancialModel_Type);
+
+	/// Add the Common type object to GeothermalCosts_Type
+	if (PyType_Ready(&Common_Type) < 0) { goto fail; }
+	PyDict_SetItemString(GeothermalCosts_Type.tp_dict,
+				"Common",
+				(PyObject*)&Common_Type);
+	Py_DECREF(&Common_Type);
 
 	/// Add the Outputs type object to GeothermalCosts_Type
 	if (PyType_Ready(&Outputs_Type) < 0) { goto fail; }

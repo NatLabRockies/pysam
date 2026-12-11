@@ -6,112 +6,56 @@ Geothermal
 .. automodule:: PySAM.Geothermal
 	:members:
 
-Geothermal is a wrapper for the SSC compute module `cmod_geothermal.cpp <https://github.com/NREL/ssc/blob/develop/ssc/cmod_geothermal.cpp>`_
+Geothermal is a wrapper for the SSC compute module `cmod_geothermal.cpp <https://github.com/NatLabRockies/ssc/blob/develop/ssc/cmod_geothermal.cpp>`_
 
 Interdependent Variables
 --------------------------
 
 The variables listed below are interdependent with other variables. If you change the value of one of these variables, you may need to change values of other variables. The SAM user interface manages these interdependent variables, but in PySAM, it is up to you change the value of all interdependent variables so they are consistent. See :doc:`../interdependent-variables` for examples and details.
 
- - T_htf_hot_ref
+ - const_per_interest_rate1
 
- - allow_reservoir_replacements
+ - const_per_interest_rate2
 
- - ambient_pressure
+ - const_per_interest_rate3
 
- - analysis_type
+ - const_per_interest_rate4
 
- - conversion_subtype
+ - const_per_interest_rate5
 
- - conversion_type
+ - const_per_months1
 
- - decline_type
+ - const_per_months2
 
- - delta_pressure_equip
+ - const_per_months3
 
- - design_temp
+ - const_per_months4
 
- - drilling_success_rate
+ - const_per_months5
 
- - dt_prod_well
+ - const_per_percent1
 
- - excess_pressure_pump
+ - const_per_percent2
 
- - failed_prod_flow_ratio
+ - const_per_percent3
 
- - fracture_angle
+ - const_per_percent4
 
- - fracture_aperature
+ - const_per_percent5
 
- - fracture_length
+ - const_per_upfront_rate1
 
- - fracture_spacing
+ - const_per_upfront_rate2
 
- - fracture_width
+ - const_per_upfront_rate3
 
- - geothermal_analysis_period
+ - const_per_upfront_rate4
 
- - hr_pl_nlev
+ - const_per_upfront_rate5
 
- - inj_prod_well_distance
-
- - injectivity_index
-
- - model_choice
-
- - nameplate
-
- - num_fractures
-
- - num_wells
-
- - num_wells_getem
-
- - plant_efficiency_input
-
- - prod_well_choice
-
- - pump_efficiency
-
- - reservoir_height
-
- - reservoir_model_inputs
-
- - reservoir_permeability
-
- - reservoir_pressure_change
-
- - reservoir_pressure_change_type
-
- - reservoir_width
-
- - resource_depth
-
- - resource_temp
-
- - resource_type
-
- - rock_density
-
- - rock_specific_heat
-
- - rock_thermal_conductivity
-
- - specified_pump_work_amount
-
- - specify_pump_work
-
- - stim_success_rate
-
- - subsurface_water_loss
-
- - temp_decline_max
-
- - temp_decline_rate
+ - geo_financial_model
 
  - use_weather_file_conditions
-
- - well_flow_rate
 
  - wet_bulb_temp
 
@@ -119,6 +63,18 @@ Functions
 -----------
 
 .. autoclass:: PySAM.Geothermal.Geothermal
+	:members:
+
+SystemControl Group
+--------------------
+
+.. autoclass:: PySAM.Geothermal.Geothermal.SystemControl
+	:members:
+
+FinancialModel Group
+---------------------
+
+.. autoclass:: PySAM.Geothermal.Geothermal.FinancialModel
 	:members:
 
 GeoHourly Group
@@ -131,6 +87,24 @@ AdjustmentFactors Group
 ------------------------
 
 .. autoclass:: PySAM.Geothermal.Geothermal.AdjustmentFactors
+	:members:
+
+FinancialParameters Group
+--------------------------
+
+.. autoclass:: PySAM.Geothermal.Geothermal.FinancialParameters
+	:members:
+
+Costs Group
+------------
+
+.. autoclass:: PySAM.Geothermal.Geothermal.Costs
+	:members:
+
+FinancialParameters Group
+--------------------------
+
+.. autoclass:: PySAM.Geothermal.Geothermal.FinancialParameters
 	:members:
 
 Outputs Group

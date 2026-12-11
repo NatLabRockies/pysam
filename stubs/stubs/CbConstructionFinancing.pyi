@@ -26,23 +26,6 @@ class CbConstructionFinancing(object):
 	def __init__(self, *args, **kwargs):
 		pass
 
-	class SystemCosts(object):
-		def assign(self, dict): 
-			pass
-	
-		def replace(self, dict): 
-			pass
-	
-		def export(self) -> dict:
-			pass
-	
-		def __init__(self, *args, **kwargs): 
-			pass
-
-
-		total_installed_cost = float
-
-
 	class FinancialParameters(object):
 		def assign(self, dict): 
 			pass
@@ -77,6 +60,23 @@ class CbConstructionFinancing(object):
 		const_per_upfront_rate3 = float
 		const_per_upfront_rate4 = float
 		const_per_upfront_rate5 = float
+
+
+	class SystemCosts(object):
+		def assign(self, dict): 
+			pass
+	
+		def replace(self, dict): 
+			pass
+	
+		def export(self) -> dict:
+			pass
+	
+		def __init__(self, *args, **kwargs): 
+			pass
+
+
+		total_installed_cost = float
 
 
 	class Outputs(object):
