@@ -1,0 +1,19 @@
+.. 8.0.0.post1:
+
+Version 8.0.0.post1
+===============================================
+
+PySAM 8.0.0 was released August 19, 2026 and corresponds to SAM 2026.7.3, SSC Version 308.
+
+This page compares the PySAM Modules' input variables and the defaults for these input variables 
+between the current release and the last release.
+
+This helps track which variables and defaults have changed between releases to make it easier to notify users during version upgrade.
+
+Below are lists for each PySAM Module:
+    1. New Default configurations
+    2. Removed Default configurations
+    3. Modified Variables: New variables, Removed variables and Type-changed variables
+    4. Modified Default Values
+
+Added support for Python 3.15
