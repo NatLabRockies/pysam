@@ -15,8 +15,15 @@ def get_monthly_peaks(load_profile, steps_per_hour):
     :param: steps_per_hour:
         integer of steps per hour. 1=hourly data, 4=15 min data, etc
     :return: list of peak values, length 12
+    :raises ValueError: if the length of load_profile is not 8760 * steps_per_hour
     """
+    if len(load_profile) != 8760 * steps_per_hour:
+        raise ValueError(
+            f"load_profile has {len(load_profile)} values, expected 8760 * steps_per_hour = {8760 * steps_per_hour}"
+        )
     peaks = []
     for i in range(0, 12):
-        peaks.append(max(load_profile[max_hrs[i]:max_hrs[i + 1]]))
+        start = max_hrs[i] * steps_per_hour
+        end = max_hrs[i + 1] * steps_per_hour
+        peaks.append(max(load_profile[start:end]))
     return peaks
