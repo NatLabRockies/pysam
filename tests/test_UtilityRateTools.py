@@ -76,3 +76,32 @@ def test_dc_flat_mat():
 
     assert(len(flat_demand) == 24) # 12 months, 2 tiers per month
     assert(flat_demand[0][2] == 100) # Tier max in kW
+
+def test_lookback_months_apply_only_to_flagged_months():
+    urdb = str(Path(__file__).parent / "urdbv7.json")
+    with open(urdb, 'r') as file:
+        urdb_data = json.load(file)
+    # Summer-only ratchet: 80% of the peak demand from June to September
+    urdb_data["lookbackpercent"] = 0.8
+    urdb_data["lookbackrange"] = 11
+    urdb_data["lookbackmonths"] = [False] * 5 + [True] * 4 + [False] * 3
+
+    ur5 = tools.URDBv8_to_ElectricityRates(urdb_data)
+
+    percentages = [month[0] for month in ur5['ur_billing_demand_lookback_percentages']]
+    assert percentages == [0] * 5 + [80.0] * 4 + [0] * 3
+
+
+def test_urdb_input_is_not_modified():
+    urdb = str(Path(__file__).parent / "urdbv7.json")
+    with open(urdb, 'r') as file:
+        urdb_data = json.load(file)
+    original = json.loads(json.dumps(urdb_data))
+
+    first = tools.URDBv8_to_ElectricityRates(urdb_data)
+    second = tools.URDBv8_to_ElectricityRates(urdb_data)
+
+    assert urdb_data == original
+    for name in ['ur_ec_sched_weekday', 'ur_ec_sched_weekend', 'ur_dc_sched_weekday', 'ur_dc_sched_weekend']:
+        assert first[name] == second[name]
+    assert first['ur_ec_sched_weekday'][0][0] == original['energyweekdayschedule'][0][0] + 1

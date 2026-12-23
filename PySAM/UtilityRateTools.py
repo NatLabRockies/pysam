@@ -19,10 +19,8 @@ def URDBv8_to_ElectricityRates(urdb_response):
 
     def try_get_schedule(urdb_name, data_name):
         if urdb_name in urdb_response.keys():
-            urdb_data[data_name] = urdb_response[urdb_name]
-            for i in range(12):
-                for j in range(24):
-                    urdb_data[data_name][i][j] += 1
+            # Copy so the caller's URDB dict keeps its zero-indexed periods
+            urdb_data[data_name] = [[period + 1 for period in month] for month in urdb_response[urdb_name]]
 
     def try_get_rate_structure(urdb_name, data_name):
         mat = []
@@ -169,7 +167,8 @@ def URDBv8_to_ElectricityRates(urdb_response):
         if 'lookbackmonths' in urdb_response.keys():
             lbm = urdb_response['lookbackmonths']
         
-        lookback_percentages = [ [0, 0] ] * 12
+        # One list per month; [[0, 0]] * 12 would share a single inner list across all months
+        lookback_percentages = [[0, 0] for _ in range(12)]
         for i in range(0, len(lookback_percentages)):
             if lbm[i]:
                 lookback_percentages[i][0] = lbp
