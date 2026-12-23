@@ -19,3 +19,26 @@ def test_monthly_load_hourly():
     assert(peaks[7] == 300)
     assert(peaks[8] == 100)
 
+
+
+@pytest.mark.parametrize("steps_per_hour", [2, 4])
+def test_monthly_load_subhourly(steps_per_hour):
+    load = [100] * 8760 * steps_per_hour
+
+    # Last time step of July, first and last time step of December
+    load[5088 * steps_per_hour - 1] = 200
+    load[8016 * steps_per_hour] = 300
+    load[-1] = 400
+
+    peaks = get_monthly_peaks(load, steps_per_hour)
+
+    assert len(peaks) == 12
+    assert peaks[6] == 200
+    assert peaks[11] == 400
+    assert peaks[:6] == [100] * 6
+    assert peaks[7:11] == [100] * 4
+
+
+def test_monthly_load_wrong_length():
+    with pytest.raises(ValueError):
+        get_monthly_peaks([100] * 8760 * 4, 1)
