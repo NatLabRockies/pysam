@@ -54,3 +54,20 @@ def test_cec_inverter_library_selection():
     assert(model.InverterCECDatabase.inv_snl_vdcmax == 1500)
 
 
+@pytest.mark.parametrize("inverter_model, inverter_group, paco_name, vdcmax_name", [
+    (2, "InverterPartLoadCurve", "inv_pd_paco", "inv_pd_vdcmax"),
+    (3, "InverterCECCoefficientGenerator", "inv_cec_cg_paco", "inv_cec_cg_vdcmax"),
+    (4, "InverterMermoudLejeuneModel", "ond_PMaxOUT", "ond_VAbsMax"),
+])
+def test_inverter_model_system_sizing(inverter_model, inverter_group, paco_name, vdcmax_name):
+    model = pvsamv1.default("FlatPlatePVSingleOwner")
+    model.Lifetime.analysis_period = 1
+    model.Inverter.inverter_model = inverter_model
+    inverter = getattr(model, inverter_group)
+    setattr(inverter, paco_name, 1000000)
+    setattr(inverter, vdcmax_name, 1500)
+    n_strings, n_combiners, n_inverters, calculated_system_capacity = PySAM.Pvsamv1Tools.size_electrical_parameters(model, 130000, 1.2)
+    assert(n_strings == 8748)
+    assert(n_inverters == 108)
+    assert(calculated_system_capacity == pytest.approx(130004, abs = 1))
+    assert(model.SystemDesign.inverter_count == 108)

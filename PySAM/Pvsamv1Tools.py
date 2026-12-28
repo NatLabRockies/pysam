@@ -156,13 +156,13 @@ def size_electrical_parameters(
     elif (inverter_model==1):
         inv_power = model.InverterDatasheet.inv_ds_paco
         vdcmax_inv = model.InverterDatasheet.inv_ds_vdcmax
-    elif (inverter_model==1):
+    elif (inverter_model==2):
         inv_power = model.InverterPartLoadCurve.inv_pd_paco
         vdcmax_inv = model.InverterPartLoadCurve.inv_pd_vdcmax
-    elif (inverter_model==1):
+    elif (inverter_model==3):
         inv_power = model.InverterCECCoefficientGenerator.inv_cec_cg_paco
         vdcmax_inv = model.InverterCECCoefficientGenerator.inv_cec_cg_vdcmax
-    elif (inverter_model==1):
+    elif (inverter_model==4):
         inv_power = model.InverterMermoudLejeuneModel .ond_PMaxOUT
         vdcmax_inv = model.InverterMermoudLejeuneModel .ond_VAbsMax
     else:
